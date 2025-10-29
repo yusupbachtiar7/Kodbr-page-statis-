@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" fill="none">
+  <text x="70" y="55" font-family="Poppins, sans-serif" font-size="42" font-weight="700" fill="#3B82F6">Kodbr</text>
+  <g fill="#3B82F6" transform="translate(10, 20)">
+    <path d="M20 20 L5 15 L20 10" stroke="#3B82F6" stroke-width="3" fill="none" />
+    <path d="M35 10 L50 15 L35 20" stroke="#3B82F6" stroke-width="3" fill="none" />
+  </g>
+</svg>
